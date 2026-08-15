@@ -2,11 +2,11 @@
 
 ###
 
-<p data-importer="text" align="left">Sou a Lívia! Estudante de Análise e Desenvolvimento de Sistemas, apaixonada por tecnologia e desenvolvimento de soluções.</p>
+<p data-importer="text" align="left">Sou a Lívia! Estudante de Análise e Desenvolvimento de Sistemas, apaixonada por tecnologia e desenvolvimento.</p>
 
 ###
 
-<h2 data-importer="text" align="left">About me</h2>
+<h2 data-importer="text" align="left">Sobre Mim/h2>
 
 ###
 
