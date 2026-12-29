@@ -38,6 +38,34 @@
 
 ###
 
+<h2 align="left">Projetos</h2>
+
+###
+
+**ProGest** · [site](https://progest-beryl.vercel.app) · [painel de demonstração](https://pro-gest-rho.vercel.app/demonstracao) · [código](https://github.com/liviaghirardi/ProGest)<br>
+Sistema de vendas e gestão para uma fábrica de telas, do orçamento no site até a entrega. Projeto acadêmico em dupla: desenvolvi o front-end do site e do painel, o login com perfis de acesso e a publicação na nuvem.<br>
+`Java` `Spring Boot` `Angular` `PostgreSQL` `Docker` `AWS EC2`
+
+**LUNÉ** · [app](https://lune-jade-sigma.vercel.app) · [código](https://github.com/liviaghirardi/personal_life_organizer)<br>
+Organizador pessoal que reúne agenda, estudos, finanças, leituras e mais em 9 módulos. Pode ser instalado no celular e tem modo offline.<br>
+`React` `TypeScript` `Tailwind` `Supabase` `PWA`
+
+**Agente de Candidatura IA** · [app](https://agentedecanditaturas.streamlit.app/) · [código](https://github.com/liviaghirardi/agente-candidatura-ia)<br>
+Compara o currículo com a vaga, aponta o que falta e simula a entrevista, sem inventar experiências.<br>
+`Python` `Streamlit` `API da Groq`
+
+**Ciclo** · [site](https://conscientizacao-clicodaviolencia.vercel.app) · [código](https://github.com/liviaghirardi/conscientizacao-clicodaviolencia)<br>
+Site de conscientização sobre violência contra a mulher, com sinais, tipos de violência e canais de apoio. Pesquisa em grupo, site desenvolvido por mim.<br>
+`HTML` `CSS` `JavaScript`
+
+**Bibliotech** · [site](https://blibiotech.vercel.app) · [código](https://github.com/liviaghirardi/Blibiotech)<br>
+Página de uma biblioteca pública moderna, com novidades do acervo, eventos e serviços.<br>
+`HTML` `CSS`
+
+Veja mais no meu [portfólio](https://portifolio-liviag.vercel.app/).
+
+###
+
 <h2 data-importer="text" align="left">Contato</h2>
 
 ###
